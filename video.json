@@ -2,22 +2,22 @@
   "channelId": "UC8Do0tOnpnz1ydOZV0XKS3g",
   "videos": [
     {
+      "id": "AdyIeJpJYiw",
+      "title": "Prediksi Iklim Dasarian I Desember 2026",
+      "publishedAt": "2026-12-03T08:05:33.000Z",
+      "forecastDate": null
+    },
+    {
+      "id": "FyPDPPgHEEk",
+      "title": "Prakiraan Cuaca Esok Hari, Jumat, 04 Desember 2026",
+      "publishedAt": "2026-12-03T07:10:06.000Z",
+      "forecastDate": "2026-12-04"
+    },
+    {
       "id": "yQOWzA0MkWY",
       "title": "Prakiraan Cuaca Esok Hari, Kamis, 03 Desember 2026",
       "publishedAt": "2026-12-02T08:23:31.000Z",
       "forecastDate": "2026-12-03"
-    },
-    {
-      "id": "brUNhC3R1XU",
-      "title": "Prakiraan Cuaca Esok Hari, Rabu, 02 Desember 2026",
-      "publishedAt": "2026-12-01T08:26:22.000Z",
-      "forecastDate": "2026-12-02"
-    },
-    {
-      "id": "ma37igk1rKs",
-      "title": "Prakiraan Cuaca Esok Hari, Selasa, 01 Desember 2026",
-      "publishedAt": "2026-11-30T07:06:38.000Z",
-      "forecastDate": "2026-12-01"
     }
   ]
 }
