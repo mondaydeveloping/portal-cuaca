@@ -2,22 +2,22 @@
   "channelId": "UC8Do0tOnpnz1ydOZV0XKS3g",
   "videos": [
     {
+      "id": "JUFYbJfmHpI",
+      "title": "Prakiraan Cuaca Esok Hari, Sabtu, 05 Desember 2026",
+      "publishedAt": "2026-12-04T09:00:19.000Z",
+      "forecastDate": "2026-12-05"
+    },
+    {
+      "id": "QLme2XaPj8w",
+      "title": "Potensi Hujan Indonesia Sepekan ke Depan yang berlaku dari tanggal 4 - 10 Desember 2026",
+      "publishedAt": "2026-12-04T08:42:08.000Z",
+      "forecastDate": null
+    },
+    {
       "id": "AdyIeJpJYiw",
       "title": "Prediksi Iklim Dasarian I Desember 2026",
       "publishedAt": "2026-12-03T08:05:33.000Z",
       "forecastDate": null
-    },
-    {
-      "id": "FyPDPPgHEEk",
-      "title": "Prakiraan Cuaca Esok Hari, Jumat, 04 Desember 2026",
-      "publishedAt": "2026-12-03T07:10:06.000Z",
-      "forecastDate": "2026-12-04"
-    },
-    {
-      "id": "yQOWzA0MkWY",
-      "title": "Prakiraan Cuaca Esok Hari, Kamis, 03 Desember 2026",
-      "publishedAt": "2026-12-02T08:23:31.000Z",
-      "forecastDate": "2026-12-03"
     }
   ]
 }
