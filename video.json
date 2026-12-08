@@ -2,6 +2,12 @@
   "channelId": "UC8Do0tOnpnz1ydOZV0XKS3g",
   "videos": [
     {
+      "id": "ZGnlTSw2--4",
+      "title": "Prakiraan Cuaca Esok Hari, Rabu, 09 Desember 2026",
+      "publishedAt": "2026-12-08T05:16:39.000Z",
+      "forecastDate": "2026-12-09"
+    },
+    {
       "id": "04riRverEBk",
       "title": "Prakiraan Cuaca Esok Hari, Selasa, 08 Desember 2026",
       "publishedAt": "2026-12-07T05:13:04.000Z",
@@ -12,12 +18,6 @@
       "title": "Prakiraan Cuaca Esok Hari, Senin, 07 Desember 2026",
       "publishedAt": "2026-12-06T06:22:14.000Z",
       "forecastDate": "2026-12-07"
-    },
-    {
-      "id": "OduD7bwwWFc",
-      "title": "Prakiraan Cuaca Esok Hari, Minggu, 06 Desember 2026",
-      "publishedAt": "2026-12-05T07:47:28.000Z",
-      "forecastDate": "2026-12-06"
     }
   ]
 }
