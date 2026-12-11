@@ -2,22 +2,22 @@
   "channelId": "UC8Do0tOnpnz1ydOZV0XKS3g",
   "videos": [
     {
+      "id": "x266qVvpCDU",
+      "title": "Potensi Hujan Indonesia Sepekan ke Depan (11 - 17 Desember 2026)",
+      "publishedAt": "2026-12-11T10:47:55.000Z",
+      "forecastDate": null
+    },
+    {
+      "id": "48vA3PBw5Pc",
+      "title": "Prakiraan Cuaca Esok Hari, Sabtu, 12 Desember 2026",
+      "publishedAt": "2026-12-11T08:41:54.000Z",
+      "forecastDate": "2026-12-12"
+    },
+    {
       "id": "1oMretzi_J8",
       "title": "Prakiraan Cuaca Esok Hari, Jumat, 11 Desember 2026",
       "publishedAt": "2026-12-10T06:09:42.000Z",
       "forecastDate": "2026-12-11"
-    },
-    {
-      "id": "QUn5F4idQ4Y",
-      "title": "Prakiraan Cuaca Esok Hari, Kamis, 10 Desember 2026",
-      "publishedAt": "2026-12-09T05:35:05.000Z",
-      "forecastDate": "2026-12-10"
-    },
-    {
-      "id": "ZGnlTSw2--4",
-      "title": "Prakiraan Cuaca Esok Hari, Rabu, 09 Desember 2026",
-      "publishedAt": "2026-12-08T05:16:39.000Z",
-      "forecastDate": "2026-12-09"
     }
   ]
 }
