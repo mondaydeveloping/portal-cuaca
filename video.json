@@ -2,6 +2,12 @@
   "channelId": "UC8Do0tOnpnz1ydOZV0XKS3g",
   "videos": [
     {
+      "id": "uJnk93RkAQk",
+      "title": "Prakiraan Cuaca Esok Hari, Kamis, 24 Desember 2026",
+      "publishedAt": "2026-12-23T04:56:19.000Z",
+      "forecastDate": "2026-12-24"
+    },
+    {
       "id": "lNMClHUeRRQ",
       "title": "Prakiraan Cuaca Esok Hari, Rabu, 23 Desember 2026",
       "publishedAt": "2026-12-22T06:35:17.000Z",
@@ -12,12 +18,6 @@
       "title": "Prakiraan Cuaca Esok Hari Selasa, 22 Desember 2026",
       "publishedAt": "2026-12-21T08:13:01.000Z",
       "forecastDate": "2026-12-22"
-    },
-    {
-      "id": "13GwXwKhYiA",
-      "title": "Konvergensi Pengetahuan Iklim Lokal & Sains Meteorologi untuk Penguatan Layanan Iklim Pertanian",
-      "publishedAt": "2026-12-21T05:29:26.000Z",
-      "forecastDate": null
     }
   ]
 }
