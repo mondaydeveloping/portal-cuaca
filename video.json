@@ -2,22 +2,22 @@
   "channelId": "UC8Do0tOnpnz1ydOZV0XKS3g",
   "videos": [
     {
+      "id": "mTSFtGpepv0",
+      "title": "Potensi Hujan Indonesia Sepekan ke Depan tanggal 25 - 31 Desember 2026",
+      "publishedAt": "2026-12-25T08:34:11.000Z",
+      "forecastDate": null
+    },
+    {
+      "id": "fwxtiBcwSUg",
+      "title": "Prakiraan Cuaca Esok Hari, Sabtu, 26 Desember 2026",
+      "publishedAt": "2026-12-25T07:06:27.000Z",
+      "forecastDate": "2026-12-26"
+    },
+    {
       "id": "ipZNnlIdEZM",
       "title": "Prakiraan Cuaca Esok Hari, Jumat, 25 Desember 2026",
       "publishedAt": "2026-12-24T08:27:14.000Z",
       "forecastDate": "2026-12-25"
-    },
-    {
-      "id": "FXV1UzYgRog",
-      "title": "UPDATE PERKEMBANGAN GANGGUAN TROPIS DI SEKITAR INDONESIA",
-      "publishedAt": "2026-12-24T06:49:02.000Z",
-      "forecastDate": null
-    },
-    {
-      "id": "Nr7PrKY3Rgs",
-      "title": "Prediksi Iklim Dasarian III Desember 2026",
-      "publishedAt": "2026-12-23T12:48:14.000Z",
-      "forecastDate": null
     }
   ]
 }
