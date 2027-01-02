@@ -2,22 +2,22 @@
   "channelId": "UC8Do0tOnpnz1ydOZV0XKS3g",
   "videos": [
     {
+      "id": "Is8vKOSqqLQ",
+      "title": "Pandangan Iklim Tahun 2027",
+      "publishedAt": "2027-01-02T13:27:39.000Z",
+      "forecastDate": null
+    },
+    {
+      "id": "Or0t70fJihE",
+      "title": "Prakiraan Cuaca Esok Hari, Minggu, 03 Januari 2027",
+      "publishedAt": "2027-01-02T07:11:44.000Z",
+      "forecastDate": "2027-01-03"
+    },
+    {
       "id": "3BEmSz1TqR4",
       "title": "Potensi Hujan Indonesia Sepekan ke Depan (01-07Januari 2027)",
       "publishedAt": "2027-01-01T10:06:06.000Z",
       "forecastDate": null
-    },
-    {
-      "id": "8BWosjtWV5A",
-      "title": "Prakiraan Cuaca Esok Hari, Sabtu, 02 Januari 2027",
-      "publishedAt": "2027-01-01T08:13:51.000Z",
-      "forecastDate": "2027-01-02"
-    },
-    {
-      "id": "6Ns-Zrqu3Es",
-      "title": "Prakiraan Cuaca Esok Hari, Jumat, 01 Januari 2027",
-      "publishedAt": "2026-12-31T10:15:01.000Z",
-      "forecastDate": "2027-01-01"
     }
   ]
 }
